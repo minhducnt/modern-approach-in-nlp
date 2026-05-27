@@ -1,0 +1,14 @@
+# Slide render caches (OCR / PDF extraction)
+.slide-renders-lecture2/
+.slide-renders-lecture2-hq/
+.slide-renders-lecture2-native/
+.slide-renders-lecture3/
+
+# Local Python virtual environments
+.venv/
+.venv-pdf/
+.venv-pymupdf/
+.venv-slides/
+
+# macOS
+.DS_Store
