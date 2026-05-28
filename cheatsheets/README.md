@@ -92,6 +92,14 @@ Chủ đề chính (gộp từ `Transformer.pptx`, `Transformer-RADL-Logo-3.pptx
 | [exercise-cross-entropy.pdf](exercise-cross-entropy.pdf) | [exercise-cross-entropy.md](exercise-cross-entropy.md) |
 | [exercise-language-model.pdf](exercise-language-model.pdf) | [exercise-language-model.md](exercise-language-model.md) |
 | [exercise-tf.idf.pdf](exercise-tf.idf.pdf) | *(ma trận TF-IDF — xem lecture-01-exercises phần A)* |
+| [exercise-autoencoder.pdf](exercise-autoencoder.pdf) | [exercise-autoencoder.md](exercise-autoencoder.md) |
+| [exercise-cnn.pdf](exercise-cnn.pdf) | [exercise-cnn.md](exercise-cnn.md) |
+| [exercise-softmax.pdf](exercise-softmax.pdf) | [exercise-softmax.md](exercise-softmax.md) |
+| [exercise-word-context.pdf](exercise-word-context.pdf) | [exercise-word-context.md](exercise-word-context.md) |
+| [exercise-bert.pdf](exercise-bert.pdf) | [exercise-bert.md](exercise-bert.md) |
+| [exercise-rnn-sentiment.pdf](exercise-rnn-sentiment.pdf) | [exercise-rnn-sentiment.md](exercise-rnn-sentiment.md) |
+| [exercise-seq2seq-part2-wo-attention.pdf](exercise-seq2seq-part2-wo-attention.pdf) / [exercise-seq2seq-part2.pdf](exercise-seq2seq-part2.pdf) / [exercise-seq2seq.pdf](exercise-seq2seq.pdf) | [exercise-seq2seq.md](exercise-seq2seq.md) |
+| [AutoEncoder/CNN/BERT/Seq2Seq/RNN/Softmax/WordContext](exercise-autoencoder.pdf) | [exercise-neural-advanced-solutions.md](exercise-neural-advanced-solutions.md) |
 
 ---
 
