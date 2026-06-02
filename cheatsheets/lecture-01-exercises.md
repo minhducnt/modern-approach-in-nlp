@@ -257,7 +257,7 @@ b -= alpha * db
 
 **TF-IDF (slide 11):** $\max f$ → $tf$ → $idf=\log_2(N/df)$ → $w=tf \cdot idf$.
 
-**Ma trận TF-IDF (đề lớp):** làm trong [exercise-tf.idf.pdf](exercise-tf.idf.pdf).
+**Ma trận TF-IDF (đề lớp):** làm trong [base-exercise-tf.idf.pdf](base-exercise-tf.idf.pdf).
 
 **Logistic:** $z=w^Tx+b$ → $a=\sigma(z)$ → $\mathcal{L}$ → $dz=a-y$ → $dw$, $db$ → cập nhật.
 

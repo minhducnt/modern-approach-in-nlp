@@ -1,0 +1,12 @@
+% Override the main font declaration to add a fallback font for glyphs
+% (arrows, subscript letters, etc.) not present in Times New Roman.
+% fontspec's FallbackFont feature resolves missing code points from
+% Apple Symbols before showing an empty box.
+\AtBeginDocument{%
+  \setmainfont{Times New Roman}[
+    BoldFont        = {Times New Roman Bold},
+    ItalicFont      = {Times New Roman Italic},
+    BoldItalicFont  = {Times New Roman Bold Italic},
+    FallbackFont    = {Apple Symbols}
+  ]%
+}

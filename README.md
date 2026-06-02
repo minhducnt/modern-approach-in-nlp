@@ -38,9 +38,9 @@ Mỗi lecture có file **bài tập** tương ứng: `lecture-NN-exercises.md`.
 
 | Đề (PDF) | Lời giải |
 |----------|----------|
-| [exercise-cross-entropy.pdf](cheatsheets/exercise-cross-entropy.pdf) | [exercise-cross-entropy.md](cheatsheets/exercise-cross-entropy.md) |
-| [exercise-language-model.pdf](cheatsheets/exercise-language-model.pdf) | [exercise-language-model.md](cheatsheets/exercise-language-model.md) |
-| [exercise-tf.idf.pdf](cheatsheets/exercise-tf.idf.pdf) | [lecture-01-exercises](cheatsheets/lecture-01-exercises.md) (phần A) |
+| [base-exercise-cross-entropy.pdf](cheatsheets/base-exercise-cross-entropy.pdf) | [exercise-cross-entropy.md](cheatsheets/exercise-cross-entropy.md) |
+| [base-exercise-language-model.pdf](cheatsheets/base-exercise-language-model.pdf) | [exercise-language-model.md](cheatsheets/exercise-language-model.md) |
+| [base-exercise-tf.idf.pdf](cheatsheets/base-exercise-tf.idf.pdf) | [lecture-01-exercises](cheatsheets/lecture-01-exercises.md) (phần A) |
 
 ## Tài liệu gốc (`references/`)
 
